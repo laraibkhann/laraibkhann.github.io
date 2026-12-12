@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Laraib Khan — SQA Engineer portfolio showcasing software testing, automation, projects and experience." />
+  <title>Laraib Khan | SQA Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home"><span>&gt;_</span> laraib.khan</a>
+    <nav aria-label="Main navigation">
+      <a class="active" href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+      <a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="top-actions">
+      <button id="themeToggle" aria-label="Toggle theme" title="Toggle theme">☼</button>
+      <button id="fontToggle" aria-label="Toggle text size" title="Toggle text size">Aa</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero section">
+      <div class="bug" aria-hidden="true">🐞</div>
+      <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+      <div class="avatar-wrap">
+        <div class="avatar"><span class="avatar-initials">LK</span><span class="avatar-tag">SQA</span></div>
+        <i class="orbit-dot dot-a"></i><i class="orbit-dot dot-b"></i><i class="orbit-dot dot-c"></i>
+      </div>
+      <p class="eyebrow">QUALITY • CURIOSITY • CONTINUOUS IMPROVEMENT</p>
+      <h1>Laraib Khan</h1>
+      <h2>SQA Engineer</h2>
+      <p class="typing-line">I’m focused on <span id="typed">building reliable software</span><b class="cursor">|</b></p>
+      <p class="hero-copy">I test with curiosity, investigate with care, and help teams deliver dependable digital experiences.</p>
+      <div class="hero-buttons"><a class="btn primary" href="#projects">Explore my work <span>↗</span></a><a class="btn" href="#contact">Get in touch</a></div>
+      <div class="scroll-hint">SCROLL TO EXPLORE <span>↓</span></div>
+    </section>
+
+    <section id="about" class="section content-section">
+      <div class="section-heading"><span class="section-index">01 / ABOUT</span><h2>A little about me<span>.</span></h2></div>
+      <div class="about-grid">
+        <div class="about-text panel">
+          <p class="lead">I’m Laraib — a Software Engineering graduate and SQA professional who enjoys finding the details that make software work better.</p>
+          <p>My experience spans manual testing, functional and regression testing, API validation, and browser automation. A background in frontend development and UI/UX design helps me look at products from both a technical and user perspective.</p>
+          <p>I’m especially interested in test automation, AI-assisted products, and building practical quality processes that support the whole development team.</p>
+          <div class="facts"><div><strong>3.84/4.00</strong><small>BS Software Engineering CGPA</small></div><div><strong>Web + Mobile</strong><small>Testing focus</small></div><div><strong>Playwright</strong><small>Automation toolkit</small></div></div>
+        </div>
+        <aside class="about-side">
+          <div class="mini-card"><span class="mini-icon">⌘</span><div><b>Based in</b><small>Bahawalpur, Pakistan</small></div></div>
+          <div class="mini-card"><span class="mini-icon">◎</span><div><b>Focus</b><small>Software Quality Assurance</small></div></div>
+          <div class="mini-card"><span class="mini-icon">↗</span><div><b>Currently exploring</b><small>Automation & CI/CD</small></div></div>
+          <a class="text-link" href="https://github.com/laraibkhann" target="_blank" rel="noreferrer">View GitHub profile ↗</a>
+        </aside>
+      </div>
+    </section>
+
+    <section id="skills" class="section content-section">
+      <div class="section-heading"><span class="section-index">02 / SKILLS</span><h2>My testing toolkit<span>.</span></h2></div>
+      <div class="skills-layout">
+        <div class="skill-universe panel">
+          <div class="crosshair"></div><div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div>
+          <button class="skill-point green p1" data-skill="Manual testing">Manual testing</button>
+          <button class="skill-point blue p2" data-skill="Playwright">Playwright</button>
+          <button class="skill-point yellow p3" data-skill="API testing">API testing</button>
+          <button class="skill-point green p4" data-skill="Regression testing">Regression</button>
+          <button class="skill-point blue p5" data-skill="JavaScript">JavaScript</button>
+          <button class="skill-point yellow p6" data-skill="Postman">Postman</button>
+          <button class="skill-point green p7" data-skill="Test case design">Test cases</button>
+          <button class="skill-point blue p8" data-skill="Git & GitHub">Git & GitHub</button>
+          <button class="skill-point yellow p9" data-skill="SQL & JMeter">SQL / JMeter</button>
+          <button class="skill-point green p10" data-skill="Mobile testing">Mobile testing</button>
+          <div class="center-node">QA</div>
+        </div>
+        <div class="skills-detail">
+          <div class="skill-tabs">
+            <button class="selected" data-filter="all">All skills</button><button data-filter="automation">Automation</button>
+            <button data-filter="api">API & data</button><button data-filter="quality">Quality practice</button>
+          </div>
+          <p class="hint">Select a point or category to explore a skill.</p>
+          <div class="panel skill-card"><span class="section-index" id="skillCategory">QUALITY PRACTICE</span><h3 id="skillTitle">Manual testing</h3><p id="skillDescription">Functional, exploratory, regression and cross-platform checks to evaluate application behavior against requirements.</p><div class="skill-tags" id="skillTags"><span>Test scenarios</span><span>Defect reporting</span><span>Retesting</span></div></div>
+          <div class="tool-list"><span>TOOLS & TECHNOLOGIES</span><p>Playwright · JavaScript · Postman · Jira · Jenkins (learning) · SQL · JMeter · GitHub</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section content-section">
+      <div class="section-heading"><span class="section-index">03 / EXPERIENCE</span><h2>Where I’ve contributed<span>.</span></h2></div>
+      <div class="timeline">
+        <article class="timeline-item"><div class="time">JUL 2026 — NOV 2026</div><div class="panel timeline-card"><h3>QA Intern <span>@ Tkxel</span></h3><p>Bahawalpur, Pakistan</p><ul><li>Tested web and mobile application workflows and documented functional and usability defects.</li><li>Designed and executed test cases; reported issues with clear reproduction steps and expected versus actual results.</li><li>Performed regression testing and verified fixes in collaboration with development teams.</li><li>Gained practical exposure to Playwright automation, AI/LLM output validation and Jenkins CI/CD concepts.</li></ul><div class="skill-tags"><span>Manual QA</span><span>Regression</span><span>Playwright</span><span>AI testing</span></div></div></article>
+        <article class="timeline-item"><div class="time">MAY 2025 — JUN 2026</div><div class="panel timeline-card"><h3>Frontend Developer <span>@ Code Lab Tech</span></h3><p>Bahawalpur, Pakistan</p><ul><li>Built responsive user interfaces using HTML, CSS and JavaScript.</li><li>Debugged frontend issues and collaborated with QA and design teams to improve usability and reliability.</li></ul><div class="skill-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div></article>
+        <article class="timeline-item"><div class="time">NOV 2024 — APR 2025</div><div class="panel timeline-card"><h3>UI/UX Designer <span>@ Code’s Thinker</span></h3><p>Bahawalpur, Pakistan</p><ul><li>Created wireframes and interactive prototypes, considering usability and visual consistency.</li><li>Worked with developers to translate design requirements into functional interfaces.</li></ul><div class="skill-tags"><span>Figma</span><span>Wireframing</span><span>Usability</span></div></div></article>
+      </div>
+    </section>
+
+    <section id="projects" class="section content-section">
+      <div class="section-heading"><span class="section-index">04 / PROJECTS</span><h2>Selected QA projects<span>.</span></h2></div>
+      <div class="project-grid">
+        <article class="panel project-card"><div class="project-top"><span>01</span><span class="project-symbol">▦</span></div><h3>Cuetab Club</h3><p>Tested a snooker club management platform, covering staff management, table sessions, game scoring, billing, canteen orders and owner workflows.</p><div class="skill-tags"><span>Web QA</span><span>Functional</span><span>Regression</span></div><a href="https://cuetab.club" target="_blank" rel="noreferrer">Project website ↗</a></article>
+        <article class="panel project-card"><div class="project-top"><span>02</span><span class="project-symbol">✳</span></div><h3>DocInsight — AI Agent</h3><p>Validated an AI documentation assistant across document types by checking generated responses against the original source content.</p><div class="skill-tags"><span>AI testing</span><span>Data validation</span></div></article>
+        <article class="panel project-card"><div class="project-top"><span>03</span><span class="project-symbol">🛒</span></div><h3>E-commerce testing</h3><p>Tested SauceDemo and Demoblaze workflows including authentication, product listings, cart operations, checkout and form validation.</p><div class="skill-tags"><span>Functional</span><span>Test cases</span></div><a href="https://www.saucedemo.com/" target="_blank" rel="noreferrer">SauceDemo ↗</a></article>
+        <article class="panel project-card"><div class="project-top"><span>04</span><span class="project-symbol">⌁</span></div><h3>The Internet — Herokuapp</h3><p>Practiced browser automation and functional checks for hover actions, dropdowns, alerts, file uploads and input validation.</p><div class="skill-tags"><span>Playwright</span><span>Browser testing</span></div><a href="https://the-internet.herokuapp.com/" target="_blank" rel="noreferrer">Practice site ↗</a></article>
+      </div>
+    </section>
+
+    <section id="education" class="section content-section">
+      <div class="section-heading"><span class="section-index">05 / EDUCATION</span><h2>Learning foundation<span>.</span></h2></div>
+      <div class="education-grid">
+        <div class="panel education-card"><span class="section-index">2020 — 2024</span><h3>BS Software Engineering</h3><p>The Islamia University of Bahawalpur</p><strong>CGPA 3.84 / 4.00</strong></div>
+        <div class="panel education-card"><span class="section-index">CERTIFICATIONS</span><h3>Continuous learning</h3><ul><li>GenAI for QA — Packt (2026)</li><li>Generative AI in Software Testing — Simplilearn (2026)</li><li>Software Testing Fundamentals / ISTQB Exam Prep — Board Infinity (2026)</li><li>API Testing and Basic Overview of JMeter — 10Pearls (2026)</li></ul></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section content-section contact-section">
+      <div class="section-heading"><span class="section-index">06 / CONTACT</span><h2>Let’s build quality together<span>.</span></h2></div>
+      <div class="contact-panel panel"><div><p class="lead">Have a QA opportunity or a project that needs a careful eye?</p><p>I’d be happy to connect and discuss how I can contribute.</p></div><div class="contact-links"><a href="mailto:laraaibkhan@gmail.com">laraaibkhan@gmail.com ↗</a><a href="tel:+923090143477">+92 309 014 3477</a><a href="https://github.com/laraibkhann" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a></div></div>
+      <footer><span>© <span id="year"></span> Laraib Khan</span><span>Designed with curiosity & a QA mindset <b>●</b></span><a href="#home">Back to top ↑</a></footer>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
